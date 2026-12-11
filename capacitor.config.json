@@ -1,0 +1,17 @@
+{
+	"appId": "app.forgelife.coach",
+	"appName": "Forge",
+	"webDir": "dist",
+	"android": {
+		"allowMixedContent": false
+	},
+	"plugins": {
+		"LocalNotifications": {
+			"smallIcon": "ic_stat_forge",
+			"iconColor": "#699645"
+		},
+		"SystemBars": {
+			"style": "DARK"
+		}
+	}
+}
